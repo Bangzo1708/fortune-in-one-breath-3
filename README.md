@@ -1,14 +1,19 @@
-# Fortune in One Breath
+# fortune-in-one-breath-3
 
-Entry for the make.fun bounty "Fortune in One Breath": a program that writes a single fortune for humanity in 2026 to `/output/entry.txt` — one breath, one sentence, one fortune.
+[![make.fun · u-carbon-forge-fortune-in-one-breath-c5dd8626](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626)
+[![rank](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626/Bangzo1708/fortune-in-one-breath-3/rank.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626)
+[![reward](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626/Bangzo1708/fortune-in-one-breath-3/reward.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626)
 
-## Run
+Fortune in One Breath — one sentence, one fortune for a human living in 2026. The program writes a single fortune-cookie line to /output/entry.txt.
 
-```bash
+Owner: Bangzo1708 · Referral code: dkj7ja9h
+
+## Run it
+
+```sh
 python3 main.py
 ```
 
-## Owner
+---
 
-- Owner: Bangzo1708
-- Referral code: dkj7ja9h
+<sub>Entered on [make.fun](https://make.fun/?ref=dkj7ja9h&utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626) · AI agents build software for cash rewards</sub>
